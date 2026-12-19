@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Godot generated editor/import data
+.godot/
+.import/
+export.cfg
+export_presets.cfg
+
+# Runtime output and captures
+godot-test-output/
+*.png.tmp
+*.log
+
+# Environments and local secrets
+.venv/
+.env
+.env.*
+!.env.example
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
